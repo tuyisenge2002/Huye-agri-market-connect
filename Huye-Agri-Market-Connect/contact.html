@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Huye Agri-Market Connect</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Huye Agri-Market Connect</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#market">Market</a></li>
+        <li><a href="index.html#booking">Book Produce</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="content-box">
+      <h1>Contact & Support</h1>
+      <p>Have questions about listing produce in Huye or placing a bulk order? Send us feedback below, or find our phone and email in the footer.</p>
+
+      <form id="contactForm" class="form-card" novalidate>
+        <div class="form-group">
+          <label for="contactName">Your Name *</label>
+          <input type="text" id="contactName" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="contactEmail">Email Address *</label>
+          <input type="email" id="contactEmail" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage">Message *</label>
+          <textarea id="contactMessage" rows="4" placeholder="Write your question or feedback..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn primary-btn">Send Message</button>
+      </form>
+
+      <div id="contactFeedback" class="feedback hidden" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h2>Huye Agri-Market Connect</h2>
+        <p>Fresh local harvests, fair prices, and a stronger connection between Huye farmers and buyers.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#market">Browse the Market</a></li>
+          <li><a href="index.html#booking">Book Produce</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h3>Get in Touch</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M7 3h3l1.5 4-2 1.5a15 15 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 5 5.2 2 2 0 0 1 7 3Z" />
+            </svg>
+            <a href="tel:0783939718">0783939718</a>
+          </li>
+          <li>
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m4 7 8 6 8-6" />
+            </svg>
+            <a href="mailto:mauricetuyisenge49@gmail.com">mauricetuyisenge49@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Huye Agri-Market Connect | DTS-Huye Campus Web Development Final Project</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
