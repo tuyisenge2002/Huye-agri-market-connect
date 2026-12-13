@@ -148,10 +148,11 @@ document.addEventListener("DOMContentLoaded", () => {
       event.preventDefault();
 
       const name = document.getElementById("contactName").value.trim();
-      const email = document.getElementById("contactEmail").value.trim();
+      const emailInput = document.getElementById("contactEmail");
+      const email = emailInput.value.trim();
       const message = document.getElementById("contactMessage").value.trim();
 
-      contactFeedback.classList.remove("hidden", "success", "error");
+      contactFeedback.classList.remove("hidden", "success", "error", "pending");
 
       if (!name || !email || !message) {
         contactFeedback.textContent = "Please complete all fields before sending your message.";
@@ -159,7 +160,7 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-      if (!email.includes("@") || !email.includes(".")) {
+      if (!emailInput.validity.valid) {
         contactFeedback.textContent = "Please enter a valid email address.";
         contactFeedback.classList.add("error");
         return;
@@ -167,9 +168,26 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const subject = encodeURIComponent(`Website feedback from ${name}`);
       const body = encodeURIComponent(`${message}\n\nFrom: ${name}\nReply email: ${email}`);
-      contactFeedback.textContent = `Opening your email app with your feedback addressed to mauricetuyisenge49@gmail.com. Send the message there to complete your submission.`;
-      contactFeedback.classList.add("success");
-      window.location.href = `mailto:mauricetuyisenge49@gmail.com?subject=${subject}&body=${body}`;
+      const whatsappMessage = encodeURIComponent(
+        `Website contact message\nName: ${name}\nEmail: ${email}\n\n${message}`
+      );
+      const emailLink = document.createElement("a");
+      emailLink.href = `mailto:mauricetuyisenge49@gmail.com?subject=${subject}&body=${body}`;
+      emailLink.textContent = "Send by email";
+
+      const whatsappLink = document.createElement("a");
+      whatsappLink.href = `https://wa.me/250783939718?text=${whatsappMessage}`;
+      whatsappLink.target = "_blank";
+      whatsappLink.rel = "noopener noreferrer";
+      whatsappLink.textContent = "Send by WhatsApp";
+
+      contactFeedback.replaceChildren(
+        document.createTextNode("Choose either option or both. Nothing is sent until you tap Send in the selected app(s): "),
+        emailLink,
+        document.createTextNode(" | "),
+        whatsappLink
+      );
+      contactFeedback.classList.add("pending");
     });
   }
 });

@@ -31,7 +31,7 @@ It improves price transparency, helps buyers check stock before purchasing, redu
 - **Visual Product Categories:** Browse fruits, vegetables, grains, and roots & tubers through image cards that filter the produce directory.
 - **Interactive Crop Filter & Search (JavaScript):** Filter produce by category and search by crop name or sector.
 - **Price Calculator & WhatsApp Booking:** Calculates estimated totals in RWF, validates reservations, and opens a prefilled WhatsApp chat for customers to review and send.
-- **Contact Feedback:** The contact form opens a prefilled email, with phone and email links provided for direct contact.
+- **Contact Feedback:** The contact form prepares prefilled email and WhatsApp messages; visitors choose one or both and send them from their app.
 - **Multi-Page Navigation & Responsive Layout:** Includes `index.html`, `about.html`, and `contact.html` styled with Flexbox, Grid, and media queries.
 
 ## Folder Structure

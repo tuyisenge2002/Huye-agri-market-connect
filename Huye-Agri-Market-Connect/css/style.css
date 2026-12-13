@@ -49,30 +49,33 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 4px;
-  padding: 6px;
-  border: 1px solid #f1df9b;
-  border-radius: 12px;
-  background-color: #fff4cc;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 .nav-links a {
   display: block;
-  color: #b3261e;
+  color: #fff8df;
+  background-color: #075c46;
+  border: 1px solid #c9a83f;
   text-decoration: none;
-  padding: 8px 12px;
-  border-radius: 7px;
-  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 600;
   text-align: center;
-  transition: color 0.25s ease, background-color 0.25s ease;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .nav-links a:hover,
-.nav-links a.active,
+.nav-links a.active {
+  background-color: #e4c15a;
+  border-color: #c9a83f;
+  color: #123d30;
+}
+
 .nav-links a:focus-visible {
-  background-color: #f5df91;
-  color: #7a261b;
+  outline: 3px solid #c9a83f;
+  outline-offset: 3px;
 }
 
 /* Homepage welcome marquee */
@@ -497,6 +500,12 @@ tbody tr:hover {
   border: 1px solid #b7dfc2;
 }
 
+.feedback.pending {
+  background-color: #fff8e1;
+  color: #5f4b00;
+  border: 1px solid #efdf9b;
+}
+
 .feedback.error {
   background-color: #f8d7da;
   color: #721c24;
@@ -622,6 +631,28 @@ tbody tr:hover {
 }
 
 @media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    padding: 14px 16px;
+  }
+
+  .logo {
+    text-align: center;
+  }
+
+  .nav-links {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .nav-links li {
+    flex: 0 1 130px;
+  }
+
+  .nav-links a {
+    padding: 9px 10px;
+  }
+
   .hero h1 {
     font-size: 1.75rem;
   }
